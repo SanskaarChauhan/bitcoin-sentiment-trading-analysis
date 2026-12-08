@@ -6,8 +6,8 @@ KEY FINDINGS:
 --------------------------------------------------------------------------------
 1. Market Sentiment Distribution: 'Fear' is the most common sentiment (781 days, 29.5%)
 2. Overall Performance: 211,224 trades executed, 104,408 closed, Total PnL: $10,296,958.94, Win Rate: 83.20%
-3. Best Sentiment for Trading: 'Extreme Greed' with average PnL of $67.89
-4. Worst Sentiment for Trading: 'Neutral' with average PnL of $34.31
+3. Best Sentiment for Trading: 'Extreme Greed' with average PnL per closed trade of $130.21
+4. Worst Sentiment for Trading: 'Extreme Fear' with average PnL per closed trade of $71.03
 5. Fear vs Greed: Trading during GREED periods is more profitable (Greed: $105.70 vs Fear: $101.86)
 6. Top Trader: Account 0xb1231a4a... with Net PnL: $2,127,387.28, Win Rate: 79.10%
 7. Position Direction: SHORT positions are more profitable (Short: $118.95 vs Long: $74.56)
