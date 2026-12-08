@@ -49,8 +49,8 @@ Full write-up with suggested strategies and risk notes: [`reports/final_report.t
 ## Run it
 
 ```bash
-git clone https://github.com/SanskaarChauhan/bitcoin_project.git
-cd bitcoin_project
+git clone https://github.com/SanskaarChauhan/bitcoin-sentiment-trading-analysis.git
+cd bitcoin-sentiment-trading-analysis
 pip install -r requirements.txt
 jupyter notebook notebooks/
 ```
